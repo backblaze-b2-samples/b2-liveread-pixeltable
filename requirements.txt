@@ -1,0 +1,24 @@
+# Backblaze B2 SDK (for legacy operations)
+b2sdk>=2.0.0
+
+# AWS SDK for S3-compatible API (required for Live Read)
+boto3>=1.28.0
+
+# Webcam and image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Pixeltable for AI analysis
+pixeltable>=0.2.0
+
+# OpenAI for vision API (used by Pixeltable)
+openai>=1.0.0
+
+# Streamlit for dashboard
+streamlit>=1.28.0
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Data processing
+pandas>=2.0.0
