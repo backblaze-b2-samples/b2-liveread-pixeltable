@@ -111,7 +111,7 @@ def test_pixeltable():
         from pixeltable_analyzer import PixeltableAnalyzer
         analyzer = PixeltableAnalyzer()
         print("  ✓ Pixeltable initialized")
-        print(f"  - Database path: {analyzer.table.name if hasattr(analyzer, 'table') else 'unknown'}")
+        print(f"  - Table path: webcam_activity.frames")
         return True
     except Exception as e:
         print(f"  ✗ Pixeltable initialization failed: {e}")
